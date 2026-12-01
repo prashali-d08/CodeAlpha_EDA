@@ -21,11 +21,11 @@ This project performs Exploratory Data Analysis (EDA) on a retail sales dataset 
 
 ## Repository Files
 - `eda_analysis.py` — Python script performing data checks, summary metrics, group aggregations, and chart generation.
-- `retail_sales_dataset[1].csv` — Input retail sales dataset.
+- `retail_sales_dataset.csv` — Input retail sales dataset.
 - `sales_eda_overview.png` — Visual summary of category revenue and monthly sales trends.
 - `README.md` — Project documentation and summary of findings.
 
 ## How to Run
 ```bash
 python -m pip install pandas matplotlib seaborn
-python eda_analysis.py# CodeAlpha_EDA
+python eda_analysis.py
