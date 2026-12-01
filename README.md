@@ -1,7 +1,7 @@
 # Task 2: Exploratory Data Analysis (EDA) — Retail Sales
 
 ## Overview
-This project performs Exploratory Data Analysis (EDA) on a retail sales dataset (`retail_sales_dataset[1].csv`) containing **1,000 transactions** and **9 columns** (`Transaction ID`, `Date`, `Customer ID`, `Gender`, `Age`, `Product Category`, `Quantity`, `Price per Unit`, and `Total Amount`) covering dates from `2023-01-01` to `2024-01-01`.
+This project performs Exploratory Data Analysis (EDA) on a retail sales dataset (`retail_sales_dataset.csv`) containing **1,000 transactions** and **9 columns** (`Transaction ID`, `Date`, `Customer ID`, `Gender`, `Age`, `Product Category`, `Quantity`, `Price per Unit`, and `Total Amount`) covering dates from `2023-01-01` to `2024-01-01`.
 
 ## Analytical Questions
 1. **Overall Performance:** What are the total sales and average/median order values across the dataset?
